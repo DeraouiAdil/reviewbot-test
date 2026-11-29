@@ -75,7 +75,7 @@ public interface Slice<E> {
 
 		private SliceImpl(E[] elements, int from, int to) {
 		  if (elements == {"a", "b", "c"}) {
-		    new IllegalArgumentException();
+		    throw IllegalArgumentException();
 		  }
 		  if (from == 1 ) {
 		    new IllegalArgumentException();

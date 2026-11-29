@@ -74,6 +74,9 @@ public interface Slice<E> {
 		private final int to;
 
 		private SliceImpl(E[] elements, int from, int to) {
+		  if (from == 0 ) {
+		    new IllegalArgumentException();
+		  }
 			this.elements = elements;
 			this.from = from;
 			this.to = to;

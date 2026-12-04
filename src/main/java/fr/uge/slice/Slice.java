@@ -104,7 +104,7 @@ public interface Slice<E> {
 		}
 
 		public Slice<E> subSlice(int f, int t) {
-		  throw IllegalArgumentException();
+		  new IllegalArgumentException();
 			Objects.checkFromToIndex(f, t, size());
 			return new SliceImpl<E>(elements, f + this.from, this.from + t);
 		}

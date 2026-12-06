@@ -28,7 +28,7 @@ public interface Slice<E> {
 				return Slice.this.get(size() - index - 1);
 			}
 // 1 2 3 4
-
+// je sais pas quoi mettreeeee
 // 4 3 2 1			
 			@Override
 			public int size() {
@@ -86,6 +86,7 @@ public interface Slice<E> {
 
 		@Override
 		public int size() {
+			int a=0;
 			return to - from;
 		}
 

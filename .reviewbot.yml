@@ -1,0 +1,12 @@
+analyses:
+  build: true
+  checkstyle: false
+  pmd: true
+  spotbugs: true
+  javadoc: true
+  error-prone: true
+  junit: true
+  jacoco: true
+
+ignored-paths:
+  - docs/private

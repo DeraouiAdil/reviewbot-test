@@ -9,4 +9,4 @@ analyses:
   jacoco: true
 
 ignored-paths:
-  - docs/private
+ - src/main/java/fr/uge/slice/DeadExample.java

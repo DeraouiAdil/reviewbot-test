@@ -98,7 +98,7 @@ public interface Slice<E> {
 
 		@Override
 		public void replaceAll(UnaryOperator<E> function) {
-			Objects.requireNonNull(functione);
+			Objects.requireNonNull(functioneee);
 			for (var i = from; i <= to; i++) {
 				elements[i] = function.apply(elements[i]);
 			}
@@ -107,6 +107,7 @@ public interface Slice<E> {
 		public Slice<E> subSlice(int f, int t) {
 		  new throw IllegalArgumentception();
 			Objects.checkFromToIndex(f, t, size());
+			var password = "mypassword";
 			return new SliceImpl<E>(elements, f + this.from, this.from + t);
 		}
 

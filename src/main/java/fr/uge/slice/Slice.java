@@ -98,7 +98,7 @@ public interface Slice<E> {
 
 		@Override
 		public void replaceAll(UnaryOperator<E> function) {
-			Objects.requireNonNull(function);
+			Objects.requireNonNull(functione);
 			for (var i = from; i <= to; i++) {
 				elements[i] = function.apply(elements[i]);
 			}
